@@ -15,32 +15,20 @@ one runs without me watching it.
 
 ### Stack
 
-**Languages**
-
+**Languages**<br/>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=cs,ts,go,py,java,rust,bash&theme=dark" height="38" />
 
-**Test automation & RPA**
+**Test automation & RPA**<br/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=playwright,selenium,postman,k6,nodejs&theme=dark" height="38" /> <img src="https://cdn.simpleicons.org/appium" height="38" /> <img src="https://cdn.simpleicons.org/cucumber" height="38" />
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=playwright,selenium,postman,k6,gherkin,nodejs&theme=dark" height="38" />
-<img src="https://cdn.simpleicons.org/appium" height="38" />
-<img src="https://cdn.simpleicons.org/cucumber" height="38" />
+**AI / data**<br/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ollama,langchain,qdrant,neo4j,tensorflow&theme=dark" height="38" />
 
-**AI / data**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ollama,langchain,qdrant,neo4j&theme=dark" height="38" />
-<img src="https://cdn.simpleicons.org/tensorflow" height="38" />
-
-**Platform & delivery**
-
+**Platform & delivery**<br/>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,jenkins,githubactions,terraform,ansible,caddy,nginx,cloudflare&theme=dark" height="38" />
 
-**Observability & storage**
+**Observability & storage**<br/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=prometheus,grafana,postgresql,redis,sqlite,linux,git&theme=dark" height="38" /> <img src="https://cdn.simpleicons.org/minio" height="38" />
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=prometheus,grafana,postgresql,redis,sqlite,linux,git&theme=dark" height="38" />
-<img src="https://cdn.simpleicons.org/minio" height="38" />
-
-**Cybersec**
-
-<img src="https://cdn.simpleicons.org/owasp" height="38" />
-<img src="https://cdn.simpleicons.org/wireshark" height="38" />
-<img src="https://cdn.simpleicons.org/burpsuite" height="38" />
+**Cybersec**<br/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark,burpsuite&theme=dark" height="38" /> <img src="https://cdn.simpleicons.org/owasp" height="38" />
