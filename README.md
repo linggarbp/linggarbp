@@ -30,5 +30,12 @@ one runs without me watching it.
 **Observability & storage**<br/>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=prometheus,grafana,postgresql,redis,sqlite,linux,git&theme=dark" height="38" /> <img src="https://cdn.simpleicons.org/minio" height="38" />
 
-**Cybersec**<br/>
+**Cyber security**<br/>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark,burpsuite&theme=dark" height="38" /> <img src="https://cdn.simpleicons.org/owasp" height="38" />
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/linggarbp/linggarbp/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/linggarbp/linggarbp/output/snake-light.svg" />
+</picture>
